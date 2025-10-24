@@ -9,26 +9,8 @@ export default function Home() {
         </h1>
 
         <div className="flex flex-col gap-4">
-          <Link
-            href="/epic_VisualizadorDeTrabajosAgendadosVistaCliente"
-            className="bg-blue-500 text-white py-3 px-6 rounded-lg hover:bg-blue-600 transition-colors text-center"
-          >
-            Trabajos Agendados (Cliente)
-          </Link>
+          
 
-          <Link
-            href="/epic_VisualizadorDeTrabajosAgendadosVistaProveedor"
-            className="bg-blue-500 text-white py-3 px-6 rounded-lg hover:bg-green-600 transition-colors text-center"
-          >
-            Trabajos Agendados (Proveedor)
-          </Link>
-
-          <Link
-            href="/solicitud-trabajo"
-            className="bg-blue-500 text-white py-3 px-6 rounded-lg hover:bg-purple-600 transition-colors text-center"
-          >
-            Solicitud Trabajo
-          </Link>
 
           <Link
             href="/register_a_job"
@@ -37,13 +19,6 @@ export default function Home() {
             Registrar Trabajo
           </Link>
 
-          {/* 🔹 Agrego tu epic HU-2 */}
-          <Link
-            href="/agenda_proveedor"
-            className="bg-blue-500 text-white py-3 px-6 rounded-lg hover:bg-cyan-600 transition-colors text-center"
-          >
-            Agenda proveedor
-          </Link>
           
         </div>
       </main>
